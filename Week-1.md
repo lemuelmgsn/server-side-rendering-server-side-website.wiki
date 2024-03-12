@@ -37,21 +37,12 @@ https://github.com/lemuelmgsn/server-side-rendering-server-side-website/blob/aac
 ```
 app.get('/', function(request, response) {
         fetchJson('https://fdnd-agency.directus.app/items/f_list').then((apiData) => {
-    
-    
             response.render('homepage', {data: apiData.data})
         });
 })
 
-
-
-
 app.get('/fav-lijst', function(request, response) {
     fetchJson('https://fdnd-agency.directus.app/items/f_list').then((apiData) => {
-
-
-
-
         response.render('fav-lijst', {data: apiData.data})
         });
 })
