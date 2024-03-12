@@ -52,6 +52,56 @@ app.get('/fav-lijst', function(request, response) {
 
 # Donderdag 7-3
 
+## Bouwen
+
+Deze dag heb ik een begin gebouwd van de lay-out van de favorieten lijst. Hierbij heb ik forEach gebruikt om elke huis te tonen in de database. 
+
+```
+<%- include('./partials/head') %>
+
+<main>
+
+    <h1 class="fav-h1">Bewaarde huizen</h1>
+    <form>
+        <p>Filter op:</p>
+        <select>
+            <option>Prijs</option>
+            <option>Bewaardatum</option>
+            <option>Datum</option>
+            <option>Plaats</option>
+        </select>
+    </form>
+    <!-- <a href="http://localhost:8000/">Terug naar home</a> -->
+
+</main>
+
+<section class="house-template">    
+    <% data.forEach(house => { %>
+   
+    <article class="houses">
+    
+    <ul>
+        <li><img class="house-image" src="https://fdnd-agency.directus.app/assets/<%= house.poster_image %>" alt="image house"></li>
+      <h2><%= house.street %> <%= house.house_nr %> <%= house.nr_addition %></h2>
+      <li><%= house.postal_code %></li> 
+      <li><%= house.city %></li> 
+      <li class="price"> €<%= house.price %></li> 
+      <li><%= house.agent %></li> 
+    </ul>
+
+    <form>
+        <textarea placeholder="Schrijf een notitie..."></textarea>
+        <button type="submit">Plaats notitie</button>
+    </form>
+
+    <button>Verwijderen x</button>
+
+    </article>
+   <% }); %>
+</section> -->
+
+```
+
 ***
 
 
