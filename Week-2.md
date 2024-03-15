@@ -24,6 +24,18 @@ Ik heb deze dag geprobeerd om mijn layout te bouwen die ik in Figma heb gemaakt 
 
 # Woensdag 14-3
 
+## Bouwen
+
+Deze dag heb ik met behulp van een docent de lay-out van Figma gefixt.
+
+Het probleem was dat ik de verkeerde grid-template-columns en grid-template-rows had gebruikt.
+
+![image](https://github.com/lemuelmgsn/server-side-rendering-server-side-website/assets/144004180/cb990ab1-07cd-4508-a7a2-afcd64ed2414)
+
+Het is er dan zo uit gaan zien:
+
+![image](https://github.com/lemuelmgsn/server-side-rendering-server-side-website/assets/144004180/a36ae7b9-8801-4845-b69c-85d89a81b870)
+
 
 
 ***
