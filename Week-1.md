@@ -56,6 +56,7 @@ app.get('/fav-lijst', function(request, response) {
 
 Deze dag heb ik een begin gebouwd van de lay-out van de favorieten lijst. Hierbij heb ik forEach gebruikt om elke huis te tonen in de database. 
 
+**HTML**
 ```
 <%- include('./partials/head') %>
 
