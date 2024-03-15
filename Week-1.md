@@ -1,5 +1,14 @@
 # Maandag 4-3
 
+## Analyse
+
+Opdrachtomschrijving:
+
+De aanleiding van de opdracht is dat Funda een onderbenutte functie heeft, deze functie heeft grote potentie voor een betere UX. Het gedeelte met opgeslagen huizen kan worden verbeterd naar een omgeving waar samenwerking en gegevens centraal staat voor de UX.
+ 
+Graag wil Funda bij huizen beoordelingen en punten scores toevoegen zodat de gebruiker die zelf kan definiëren en daarop kan filteren en sorteren. Verder wordt een huis vaak in samenwerking tussen twee of meer mensen gezocht, daarom wil Funda het mogelijk maken om gebruikers samen te laten werken aan hun zoektocht. Hierbij willen ze dan een herontwerp van de "Favorieten" pagina.
+
+
 ## Ontwerpen
 
 Deze dag heb ik een schets gemaakt voor de lay-out van de favorieten pagina en de detail pagina van een huis. Daarnaast ook voor beide een breakdownschets.
