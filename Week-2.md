@@ -34,7 +34,7 @@ Het probleem was dat ik de verkeerde grid-template-columns en grid-template-rows
 
 Het is er dan zo uit gaan zien:
 
-![image](https://github.com/lemuelmgsn/server-side-rendering-server-side-website/assets/144004180/a36ae7b9-8801-4845-b69c-85d89a81b870)
+![image](https://github.com/lemuelmgsn/server-side-rendering-server-side-website/assets/144004180/b7140005-0ce6-490e-8562-dd859d87f124)
 
 
 
